@@ -24,6 +24,8 @@ class SearchRequest extends AbstractRequest
 {
     use ApiAllowedCheckTrait, ApiBuilderCallableTrait;
 
+    public $searchableId = null;
+
     protected array $allowedApis = [
         'query'  => Query::class,
         'from'   => From::class,
