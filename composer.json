@@ -7,15 +7,23 @@
             "Funphp\\Elasticsearch\\": "src/"
         }
     },
+    "autoload-dev": {
+        "psr-4": {
+            "Funphp\\Elasticsearch\\Tests\\": "tests/"
+        }
+    },
     "authors": [
         {
             "name": "Axerli"
         }
     ],
     "require": {
-        "php": ">=7.4",
-        "elasticsearch/elasticsearch": "^7.8.0",
-        "laravel/framework": ">=6.0"
+        "php": "^8.3",
+        "elasticsearch/elasticsearch": "^7.17.2",
+        "laravel/framework": "^10.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
     },
     "prefer-stable": true,
     "minimum-stability": "stable",

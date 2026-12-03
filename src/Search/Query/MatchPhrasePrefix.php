@@ -12,7 +12,7 @@ class MatchPhrasePrefix extends AbstractBuilder
 
     protected array $params = [];
 
-    public function __construct(string $field = '', Closure $closure)
+    public function __construct(string $field, Closure $closure)
     {
         parent::__construct($field);
         $closure($this);

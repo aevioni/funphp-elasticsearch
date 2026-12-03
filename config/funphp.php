@@ -8,7 +8,7 @@ return [
             $settings = (string) env('ELASTICSEARCH_HOSTS');
             $hosts    = array_filter(explode(';', $settings));
             return $hosts ? array_map(function ($url) {
-                return array_merge(parse_url($url), [
+                return array_merge(parse_url($url) ?: [], [
                     'user' => env('ELASTICSEARCH_USER', null),
                     'pass' => env('ELASTICSEARCH_PASS', null),
                 ]);
